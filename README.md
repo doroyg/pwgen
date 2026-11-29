@@ -1,1 +1,1 @@
-password generator - a javafx desktop application
+simple password generator - a javafx desktop application
